@@ -23,10 +23,10 @@
   },
   {
    "file": "photo-2.jpg",
-   "bytes": 124624,
+   "bytes": 130119,
    "w": 1080,
    "h": 1080,
-   "sha256": "51047123f4a43f29",
+   "sha256": "22dfcbffad803815",
    "verdict": "MATCH — own dining room, own FB Page Photos tab: reclaimed wood-plank walls, white tile band, green banquettes, set tables with chopsticks/spoons, sage lattice chairs; tiny red bowl emblems illegible, no foreign business names",
    "source_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t51.82787-15/831424280_17908029129518802_340656556676816951_n.jpg?stp=c0.338.3072.3072a_dst-jpg_tt6&cstp=mx3072x3072&ctp=s552x414&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=714c7a&_nc_ohc=CrxsWr1NyzQQ7kNvwFF_ebS&_nc_oc=Adqbz953Uph5Nq3ff1D83wqL99q2NL7TpJk6-fuyGWh-ZOjQ3L0S-V80bdJLSP-n0gCwnWNF18dbu_kQOtSM_lau&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=soTDwF9sIowmx9kebbDkGg&_nc_ss=7b3a8&oh=00_AQVIl7rd47YXnP-Qv_m_EY5jkA4I_U_32JGNN7yYMhO30A&oe=6B1F9281",
    "alt": "Pho Mai Mai dining room — wood-plank walls, green banquettes, set tables",
@@ -34,20 +34,20 @@
   },
   {
    "file": "photo-3.jpg",
-   "bytes": 129244,
+   "bytes": 97626,
    "w": 900,
    "h": 675,
-   "sha256": "5b09e77363eeff0e",
+   "sha256": "f2500e9537a66313",
    "verdict": "MATCH — own Google listing (detail_name 'Pho Mai Mai', addr 1898 W 3500 S #10 West Valley City UT 84119): beef pho bowl, clear broth, rice noodles, rare beef, scallion/onion/herb garnish, sprouts; no text in frame",
    "source_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdyCnOfTG3Hi6M8ubzQAOVpqT-p_0cFHoeX_skOXfU3WKxmE4dRvVpDx4_wN47hZwu5HM-o5PMxUCqL2VSLfct41vJt_ha07Bz_cv8zasOxmGOYz_iVhQLtLMK4Gh-6746H9VBDPOdvDJ0G=w900-h675-p-k-no",
    "alt": "Beef pho — clear broth, rice noodles, rare beef, herbs and sprouts"
   },
   {
    "file": "photo-4.jpg",
-   "bytes": 105124,
+   "bytes": 93844,
    "w": 675,
    "h": 900,
-   "sha256": "fdee552be5d07fef",
+   "sha256": "e338509d7f0271b5",
    "verdict": "MATCH — own Google listing: white rectangular garnish plate branded 'PHỞ MẠI MẠI' + menu placemat 'PHỞ MẠI MẠI' header with PHỞ EXTRAS (E1-E9) and DRINKS (D1-D8) sections and prices; rotated 90deg CW for upright menu; no third-party names",
    "source_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfhhi1TZOI55kF3BoYh_jmjw5UYCBieVSsfYTIVl_3sWY-7q7LOPoFRtP9PkqkZ7rkjH1UrpbNoTwxjN-DGQgorp_gEMF0V7alJmqBOm3vsmZJaapZLLWj6-Mx6pJSgmEgSKvNYAXpwMxs=w900-h675-p-k-no",
    "alt": "Pho Mai Mai menu placemat and pho garnish plate"
