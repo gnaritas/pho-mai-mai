@@ -1,0 +1,57 @@
+{
+ "slug": "pho-mai-mai",
+ "biz": "Pho Mai Mai",
+ "matched_name": "Pho Mai Mai",
+ "matched_addr": "1898 W 3500 S #10, West Valley City, UT 84119",
+ "fid": "0x87528b00b0937873:0x6457116fefdf9134",
+ "source": "mixed: google-maps-listing (photo-3, photo-4 — own GBP listing, detail_name 'Pho Mai Mai', fid 0x87528b00b0937873:0x6457116fefdf9134, listing order verified stable vs harvest backup) + facebook-page-owner-published (photo-1, photo-2 — own FB Page Photos tab facebook.com/profile.php?id=61579423845303, browser harvest 2026-12-09)",
+ "harvested": "2026-12-09T11:18:21-0800",
+ "signage_note": "4 shipped photos, zero HOLD triggers. photo-1 = storefront exterior: black channel-letter sign on brick facade 'VIETNAMESE NOODLE HOUSE' + 'PHỞ' + cow/nón-lá-duck mascots + 'MÃI MÃI' (exterior target met; owner-published on own FB Page; source original 3072x3072, delivered 1080x1080 PIL q72). photo-2 = own dining room (wood-plank walls, green banquettes, set tables; no foreign signage). photo-3 = beef pho bowl, own Google listing, no text in frame. photo-4 = own menu placemat + garnish plate branded 'PHỞ MẠI MẠI' (rotated 90deg CW so menu reads upright; PHỞ EXTRAS E1-E9 / DRINKS D1-D8 sections visible). EXCLUDED: FB cover = 'Coming Soon' graphic banner (logo graphic, not a photo); FB hours graphic x2; GTA meme graphic; furniture-loading photo (off-topic); FB delivery scene with 'TONKOTSU RAMEN BAR' door glass (DIFFERENT business name — signage-mismatch rule); FB construction/fit-out photo (no signage, off-topic); GBP blurry shot (listing idx 8... note: idx 8 IS the shipped menu — blurry is idx 7 in harvest naming photo-8); GBP spring-roll shot with generic 'PHO' dishware stamp (ambiguous, listing idx 10); GBP photo-1 218KB over cap, not needed (fb-05 covers interior). Raw GBP harvest backup: photos_receipt.gbp-harvest-2026-12-09.bak.json.",
+ "count": 4,
+ "gallery_eligible": 4,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "bytes": 138293,
+   "w": 1080,
+   "h": 1080,
+   "sha256": "ccce26fcd6349eb6",
+   "verdict": "MATCH — storefront exterior, own FB Page Photos tab: black sign panel on brick facade, cream channel letters 'VIETNAMESE NOODLE HOUSE', oversized 'PHỞ', cartoon cow + nón-lá duck mascots, 'MÃI MÃI'; no watermarks, no third-party business names",
+   "source_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t51.82787-15/795014570_17906852103518802_3490364037945899825_n.jpg?stp=c0.338.3072.3072a_dst-jpg_tt6&cstp=mx3072x3072&ctp=s552x414&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=714c7a&_nc_ohc=YjXe_5YycIQQ7kNvwFc435H&_nc_oc=Ado9eIKQ5f43ROBiUK4ec94b4T3X0hfvJqMlrUJZ5WvLAjDVKu0cXNhhTzyUgQbHdsp77fJPH9HInxVs8xNCFapJ&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=soTDwF9sIowmx9kebbDkGg&_nc_ss=7b3a8&oh=00_AQV12H4uK3vfGtyr0eVTimuLf5kVS6Szr5owLqPk33n3nw&oe=6B1F6443",
+   "alt": "Pho Mai Mai storefront sign — VIETNAMESE NOODLE HOUSE PHỞ MÃI MÃI, West Valley City",
+   "cdn_path": "https://scontent-sea5-1.xx.fbcdn.net/v/t51.82787-15/795014570_17906852103518802_3490364037945899825_n.jpg"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 124624,
+   "w": 1080,
+   "h": 1080,
+   "sha256": "51047123f4a43f29",
+   "verdict": "MATCH — own dining room, own FB Page Photos tab: reclaimed wood-plank walls, white tile band, green banquettes, set tables with chopsticks/spoons, sage lattice chairs; tiny red bowl emblems illegible, no foreign business names",
+   "source_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t51.82787-15/831424280_17908029129518802_340656556676816951_n.jpg?stp=c0.338.3072.3072a_dst-jpg_tt6&cstp=mx3072x3072&ctp=s552x414&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=714c7a&_nc_ohc=CrxsWr1NyzQQ7kNvwFF_ebS&_nc_oc=Adqbz953Uph5Nq3ff1D83wqL99q2NL7TpJk6-fuyGWh-ZOjQ3L0S-V80bdJLSP-n0gCwnWNF18dbu_kQOtSM_lau&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=soTDwF9sIowmx9kebbDkGg&_nc_ss=7b3a8&oh=00_AQVIl7rd47YXnP-Qv_m_EY5jkA4I_U_32JGNN7yYMhO30A&oe=6B1F9281",
+   "alt": "Pho Mai Mai dining room — wood-plank walls, green banquettes, set tables",
+   "cdn_path": "https://scontent-sea5-1.xx.fbcdn.net/v/t51.82787-15/831424280_17908029129518802_340656556676816951_n.jpg"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 129244,
+   "w": 900,
+   "h": 675,
+   "sha256": "5b09e77363eeff0e",
+   "verdict": "MATCH — own Google listing (detail_name 'Pho Mai Mai', addr 1898 W 3500 S #10 West Valley City UT 84119): beef pho bowl, clear broth, rice noodles, rare beef, scallion/onion/herb garnish, sprouts; no text in frame",
+   "source_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdyCnOfTG3Hi6M8ubzQAOVpqT-p_0cFHoeX_skOXfU3WKxmE4dRvVpDx4_wN47hZwu5HM-o5PMxUCqL2VSLfct41vJt_ha07Bz_cv8zasOxmGOYz_iVhQLtLMK4Gh-6746H9VBDPOdvDJ0G=w900-h675-p-k-no",
+   "alt": "Beef pho — clear broth, rice noodles, rare beef, herbs and sprouts"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 105124,
+   "w": 675,
+   "h": 900,
+   "sha256": "fdee552be5d07fef",
+   "verdict": "MATCH — own Google listing: white rectangular garnish plate branded 'PHỞ MẠI MẠI' + menu placemat 'PHỞ MẠI MẠI' header with PHỞ EXTRAS (E1-E9) and DRINKS (D1-D8) sections and prices; rotated 90deg CW for upright menu; no third-party names",
+   "source_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfhhi1TZOI55kF3BoYh_jmjw5UYCBieVSsfYTIVl_3sWY-7q7LOPoFRtP9PkqkZ7rkjH1UrpbNoTwxjN-DGQgorp_gEMF0V7alJmqBOm3vsmZJaapZLLWj6-Mx6pJSgmEgSKvNYAXpwMxs=w900-h675-p-k-no",
+   "alt": "Pho Mai Mai menu placemat and pho garnish plate"
+  }
+ ],
+ "photos_available_on_listing": 10
+}

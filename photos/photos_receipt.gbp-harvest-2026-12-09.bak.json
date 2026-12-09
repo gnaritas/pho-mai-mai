@@ -1,0 +1,62 @@
+{
+ "slug": "pho-mai-mai",
+ "biz": "Pho Mai Mai",
+ "detail_name": "Pho Mai Mai",
+ "matched_name": "Pho Mai Mai",
+ "matched_addr": "1898 W 3500 S #10, West Valley City, UT 84119",
+ "fid": "0x87528b00b0937873:0x6457116fefdf9134",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-09T10:57:23-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdXudXAVheHKa34ZSUpO1V_3jLdv68x8VWuCQ2bC24xuG2vt-QN6bDEZ916ASoJ5iu6PA_OZpueMKtE6pGXf0u2K_UAqShSEKS-MSDOZffJjZq044lqAHt0ztXymYhQ8BUH1BEVDKdLkVUV=w900-h675-p-k-no",
+   "bytes": 218283,
+   "w": 900,
+   "h": 675,
+   "sha256": "b9e653d8e4b0c03f"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfcmTTlnK8RyrcDVMTZ_WYUus5c-UMVG0lV_wBpU2a-kXfGpnu8jpGVQqCPjNEfDRRUgPQroReb6BtY4AjDMHnz5iFZzO2YzwVF0u5zUy0Vpd73946absjyr9hX-ybfbYA14h8Wh8kgyiF-=w900-h675-p-k-no",
+   "bytes": 73265,
+   "w": 900,
+   "h": 675,
+   "sha256": "452a4017936e6fcd"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdyCnOfTG3Hi6M8ubzQAOVpqT-p_0cFHoeX_skOXfU3WKxmE4dRvVpDx4_wN47hZwu5HM-o5PMxUCqL2VSLfct41vJt_ha07Bz_cv8zasOxmGOYz_iVhQLtLMK4Gh-6746H9VBDPOdvDJ0G=w900-h675-p-k-no",
+   "bytes": 129244,
+   "w": 900,
+   "h": 675,
+   "sha256": "5b09e77363eeff0e"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf-7Cl7I_rCeNHmbzK5olXL8UYtmF8Izs40FKZOUpCk63CK6YjFn2PWvz_NQb4XsVXay7reo_5NQ9qvZDUPlO6iYFmpnO46ZSu1oasan_WMlMwdg1vX-8edppxtPJOely_oBa72WOASnhpM=w900-h675-p-k-no",
+   "bytes": 123708,
+   "w": 900,
+   "h": 675,
+   "sha256": "97645473d4375368"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9l2ss1rFRiNhgWWcksWejXpwmjOx3qA-1ye6f9krPNf4Pn0qFDHSSTW14RRHAZ1Jq9TCH1o3lViIguQs-unJa93dLx6m2HDoJloqmj0pGWrxLBWTYaSWrKQrEIiEDBk3_XI_IqwJQ0hHx=w900-h675-p-k-no",
+   "bytes": 104599,
+   "w": 900,
+   "h": 675,
+   "sha256": "fb1e1f88418b8fca"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeLVpALBX-9oolQDR_z_EzMGTwPKieNhW-raLL0DO5IibfiBqR5NGk5bEDY36QY_n0tMFLWLdJL2K5IydCKPgyMPoAVjM3JcsJn3-jC3AmCIelvaXXMb2bf3WirX-7-TFNBsLpzYr_v_OiG=w900-h675-p-k-no",
+   "bytes": 58967,
+   "w": 900,
+   "h": 675,
+   "sha256": "959744fd68c7e9e8"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
